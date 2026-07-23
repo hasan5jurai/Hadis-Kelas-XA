@@ -1,0 +1,471 @@
+<!DOCTYPE html>
+<html lang="id" class="scroll-smooth">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Uji Formatif Bab 1 | الحديث للفصل الرابع أ</title>
+    
+    <!-- Google Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Amiri:ital,wght@0,400;0,700;1,400&family=Playfair+Display:ital,wght@0,400;0,700;1,400&family=Poppins:wght@300;400;500;600&display=swap" rel="stylesheet">
+    
+    <!-- Tailwind CSS -->
+    <script src="https://cdn.tailwindcss.com"></script>
+    
+    <!-- Custom Luxury Styling -->
+    <style>
+        :root {
+            --gold-primary: #d4af37;
+            --gold-light: #f1c40f;
+            --gold-dark: #aa8c2c;
+            --bg-dark: #0a0a0a;
+            --bg-card: rgba(255, 255, 255, 0.03);
+        }
+        body {
+            background-color: var(--bg-dark);
+            background-image: radial-gradient(circle at 10% 20%, rgba(212, 175, 55, 0.05) 0%, transparent 40%),
+                              radial-gradient(circle at 90% 80%, rgba(212, 175, 55, 0.05) 0%, transparent 40%);
+            color: #f5f5f5;
+            font-family: 'Poppins', sans-serif;
+        }
+        .font-luxury { font-family: 'Playfair Display', serif; }
+        .font-arabic { font-family: 'Amiri', serif; line-height: 2.4; }
+        
+        .glass-card {
+            background: var(--bg-card);
+            backdrop-filter: blur(12px);
+            -webkit-backdrop-filter: blur(12px);
+            border: 1px solid rgba(212, 175, 55, 0.15);
+            box-shadow: 0 8px 32px 0 rgba(0, 0, 0, 0.3);
+            transition: all 0.4s ease;
+        }
+        
+        .text-gold-gradient {
+            background: linear-gradient(135deg, var(--gold-light) 0%, var(--gold-primary) 50%, var(--gold-dark) 100%);
+            -webkit-background-clip: text;
+            -webkit-text-fill-color: transparent;
+            background-clip: text;
+        }
+        
+        .btn-luxury {
+            background: linear-gradient(135deg, var(--gold-primary) 0%, var(--gold-dark) 100%);
+            color: #000;
+            font-weight: 600;
+            transition: all 0.3s ease;
+        }
+        .btn-luxury:hover {
+            box-shadow: 0 0 20px rgba(212, 175, 55, 0.4);
+            transform: scale(1.02);
+        }
+
+        /* Quiz Styling */
+        .quiz-option {
+            transition: all 0.3s ease;
+            cursor: pointer;
+        }
+        .quiz-option:hover:not(.disabled) {
+            background: rgba(212, 175, 55, 0.1);
+            border-color: var(--gold-primary);
+        }
+        .quiz-option.correct {
+            background: rgba(34, 197, 94, 0.2) !important;
+            border-color: #22c55e !important;
+            color: #86efac !important;
+        }
+        .quiz-option.wrong {
+            background: rgba(239, 68, 68, 0.2) !important;
+            border-color: #ef4444 !important;
+            color: #fca5a5 !important;
+        }
+        .quiz-option.disabled {
+            cursor: not-allowed;
+            opacity: 0.6;
+        }
+        .pembahasan-box {
+            max-height: 0;
+            overflow: hidden;
+            transition: max-height 0.5s ease-out, opacity 0.5s ease;
+            opacity: 0;
+        }
+        .pembahasan-box.active {
+            max-height: 500px;
+            opacity: 1;
+        }
+        
+        /* Score Card Animation */
+        .score-card {
+            animation: slideDown 0.6s cubic-bezier(0.4, 0, 0.2, 1);
+        }
+        @keyframes slideDown {
+            from { opacity: 0; transform: translateY(-20px); }
+            to { opacity: 1; transform: translateY(0); }
+        }
+    </style>
+</head>
+<body class="antialiased">
+
+    <!-- NAVIGATION -->
+    <nav class="sticky top-0 z-50 glass-card border-b border-yellow-900/20 px-4 py-4">
+        <div class="max-w-6xl mx-auto flex justify-between items-center">
+            <div class="flex items-center gap-4">
+                <a href="index.html" class="flex items-center gap-2 text-gray-300 hover:text-yellow-500 transition-colors group text-sm">
+                    <svg class="w-5 h-5 group-hover:-translate-x-1 transition-transform" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M3 12l2-2m0 0l7-7 7 7M5 10v10a1 1 0 001 1h3m10-11l2 2m-2-2v10a1 1 0 01-1 1h-3m-6 0a1 1 0 001-1v-4a1 1 0 011-1h2a1 1 0 011 1v4a1 1 0 001 1m-6 0h6"></path></svg>
+                    Beranda
+                </a>
+                <span class="text-gray-600">|</span>
+                <a href="1.html" class="flex items-center gap-2 text-gray-300 hover:text-yellow-500 transition-colors group text-sm">
+                    <svg class="w-5 h-5 group-hover:-translate-x-1 transition-transform" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M10 19l-7-7m0 0l7-7m-7 7h18"></path></svg>
+                    Materi Bab 1
+                </a>
+            </div>
+            <div class="hidden md:block text-right">
+                <p class="text-xs text-gray-500 uppercase tracking-widest">Uji Formatif</p>
+                <p class="text-sm font-semibold text-yellow-600">MAS Diniyah Limo Jurai</p>
+            </div>
+        </div>
+    </nav>
+
+    <!-- HEADER -->
+    <header class="py-12 px-4 text-center">
+        <div class="max-w-3xl mx-auto">
+            <span class="inline-block px-4 py-1 rounded-full border border-yellow-600/30 bg-yellow-600/10 text-yellow-500 text-sm tracking-widest uppercase mb-4">Evaluasi Pembelajaran</span>
+            <h1 class="font-luxury text-4xl md:text-5xl font-bold text-gold-gradient mb-4">Uji Formatif Bab 1</h1>
+            <p class="text-gray-400 text-lg">Hak Sesama Muslim: Matan, Terjemahan, dan Syarah Subulus Salam</p>
+        </div>
+    </header>
+
+    <!-- MAIN CONTENT -->
+    <main class="max-w-4xl mx-auto px-4 pb-20 space-y-8">
+
+        <!-- SCORE CARD (Hidden by default) -->
+        <div id="score-card" class="hidden score-card glass-card rounded-2xl p-8 text-center border-2 border-yellow-600/30 mb-8">
+            <h2 class="font-luxury text-3xl text-white mb-2">Hasil Evaluasi Anda</h2>
+            <div class="text-6xl font-bold text-gold-gradient my-4" id="score-display">0/10</div>
+            <p class="text-gray-400 mb-6" id="score-message">Teruslah belajar untuk meningkatkan pemahaman Anda.</p>
+            <button onclick="resetQuiz()" class="btn-luxury px-8 py-3 rounded-full text-sm font-bold inline-flex items-center gap-2">
+                <svg class="w-4 h-4" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M4 4v5h.582m15.356 2A8.001 8.001 0 004.582 9m0 0H9m11 11v-5h-.581m0 0a8.003 8.003 0 01-15.357-2m15.357 2H15"></path></svg>
+                Ulangi Uji Formatif
+            </button>
+        </div>
+
+        <!-- QUIZ CONTAINER -->
+        <form id="quiz-form" class="space-y-6">
+            <!-- Questions will be injected here by JavaScript -->
+        </form>
+
+        <!-- SUBMIT BUTTON -->
+        <div class="text-center pt-8" id="submit-container">
+            <button onclick="submitQuiz()" class="btn-luxury px-10 py-4 rounded-full text-lg font-bold inline-flex items-center gap-3 shadow-lg shadow-yellow-900/20">
+                <svg class="w-6 h-6" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M9 12l2 2 4-4m6 2a9 9 0 11-18 0 9 9 0 0118 0z"></path></svg>
+                Kirim Jawaban & Lihat Hasil
+            </button>
+            <p class="text-gray-500 text-sm mt-4">Pastikan Anda telah menjawab semua 10 soal sebelum mengirim.</p>
+        </div>
+
+    </main>
+
+    <!-- FOOTER -->
+    <footer class="py-12 px-4 border-t border-yellow-900/20 text-center text-gray-500 text-sm bg-black/40">
+        <p class="font-luxury text-yellow-600 text-lg mb-2">الحديث للفصل الرابع أ</p>
+        <p>&copy; 2026 MAS Diniyah Limo Jurai. Hak Cipta Dilindungi.</p>
+        <p class="mt-2">Penulis: In’amul Hasan, S.Ag., M.Si. | Kontak: inamul.hasan@ui.ac.id</p>
+    </footer>
+
+    <!-- JAVASCRIPT FOR QUIZ -->
+    <script>
+        const quizData = [
+            {
+                id: 1,
+                question: "Berdasarkan syarah Imam As-San'ani, makna 'الحقُّ' (Haqqun) dalam konteks hadis ini adalah...",
+                options: [
+                    "A. Hak milik pribadi yang tidak bisa diganggu gugat", 
+                    "B. Hak yang wajib ditunaikan karena pergaulan dan kesamaan dalam Islam", 
+                    "C. Hak penguasa atas rakyatnya dalam pemerintahan", 
+                    "D. Hak untuk mendapatkan harta warisan dari keluarga"
+                ],
+                correct: 1,
+                pembahasan: "Imam As-San'ani menjelaskan: 'الْحَقُّ الَّذِي يَجِبُ عَلَيْهِ أَدَاؤُهُ لَهُ، بِسَبَبِ صُحْبَتِهِ وَمُوَافَقَتِهِ فِي الْإِسْلَامِ' (Hak yang wajib ditunaikan baginya, karena pergaulannya dan kesamaannya dalam Islam)."
+            },
+            {
+                id: 2,
+                question: "Kata 'فَشَمِّتْهُ' (Fasyammit-hu) diperintahkan untuk diucapkan ketika...",
+                options: [
+                    "A. Seorang muslim bertemu di jalan", 
+                    "B. Seorang muslim bersin lalu memuji Allah (mengucapkan Alhamdulillah)", 
+                    "C. Seorang muslim mengundang walimah", 
+                    "D. Seorang muslim sedang sakit"
+                ],
+                correct: 1,
+                pembahasan: "Syarah menyebutkan: 'إِذَا عَطَسَ فَحَمِدَ اللَّهَ فَشَمِّتْهُ' (Jika dia bersin lalu memuji Allah, maka doakanlah dia)."
+            },
+            {
+                id: 3,
+                question: "Apa implementasi nyata dari 'اسْتَنْصَحَكَ' (Istanashahaka) bagi pelajar di lingkungan sekolah?",
+                options: [
+                    "A. Meminjamkan uang tanpa batas waktu", 
+                    "B. Membantu teman menyontek saat ujian agar nilainya bagus", 
+                    "C. Memberikan saran yang tulus dan mengarahkan pada kebaikan saat teman meminta pendapat", 
+                    "D. Meminta izin untuk keluar kelas saat pelajaran berlangsung"
+                ],
+                correct: 2,
+                pembahasan: "Kata 'اسْتَنْصَحَكَ' berarti meminta nasihat. Implementasinya adalah memberikan arahan yang tulus (فَأَخْلِصْ) demi kebaikan agama dan dunia teman."
+            },
+            {
+                id: 4,
+                question: "Menurut urutan matan hadis, hak yang disebutkan setelah 'jika dia mengundangmu, penuhilah' adalah...",
+                options: [
+                    "A. Jika dia bersin, doakanlah", 
+                    "B. Jika dia sakit, jenguklah", 
+                    "C. Jika dia meminta nasihat, berilah nasihat", 
+                    "D. Jika dia meninggal, iringilah jenazahnya"
+                ],
+                correct: 2,
+                pembahasan: "Urutan dalam matan: 1. Salam, 2. Undangan (فَأَجِبْهُ), 3. Meminta nasihat (فَانْصَحْهُ), 4. Bersin, 5. Sakit, 6. Meninggal."
+            },
+            {
+                id: 5,
+                question: "Makna 'فَاتَّبِعْهُ' (Fattabi'hu) dalam konteks kehidupan modern di sekolah adalah...",
+                options: [
+                    "A. Mengikuti shalat jenazah dan mendoakan almarhum", 
+                    "B. Membicarakan aib almarhum di grup media sosial", 
+                    "C. Mengabaikan berita duka cita agar tidak repot", 
+                    "D. Hanya mengirim uang duka tanpa mendoakan"
+                ],
+                correct: 0,
+                pembahasan: "'فَاتَّبِعْهُ' berarti mengiringi jenazahnya (شَيِّعْ جِنَازَتَهُ), yang diimplementasikan dengan mengikuti shalat jenazah dan mendoakan."
+            },
+            {
+                id: 6,
+                question: "Menurut syarah, bagaimana hukum memulai salam dan menjawabnya?",
+                options: [
+                    "A. Memulai wajib, menjawab sunnah", 
+                    "B. Memulai sunnah, menjawab fardhu", 
+                    "C. Keduanya sunnah muakkadah", 
+                    "D. Keduanya wajib 'ain"
+                ],
+                correct: 1,
+                pembahasan: "Syarah menyebutkan: 'نقلَ ابنُ عبدِ البرّ وغيرهُ أن الابتداءَ بالسلامِ سنةٌ، وأنَّ ردَّه فرضٌ' (Ibnu Abdil Barr dan lainnya menukil bahwa memulai salam adalah sunnah, sedangkan menjawabnya fardhu)."
+            },
+            {
+                id: 7,
+                question: "Jika yang diberi salam adalah satu orang (bukan jamaah), maka hukum menjawabnya adalah...",
+                options: [
+                    "A. Fardhu 'Ain (wajib bagi individu tersebut)", 
+                    "B. Fardhu Kifayah", 
+                    "C. Sunnah", 
+                    "D. Mubah"
+                ],
+                correct: 0,
+                pembahasan: "Syarah menjelaskan: 'فإنْ كانَ المسلَّمُ عليهِ واحدًا أوجبَ الردُّ عليهِ عينًا' (Jika yang diberi salam satu orang, diwajibkan menjawabnya secara 'ain/individu)."
+            },
+            {
+                id: 8,
+                question: "Mengapa disyariatkan memuji Allah saat bersin menurut penjelasan syarah?",
+                options: [
+                    "A. Karena bersin adalah tanda penyakit yang harus dikeluhkan", 
+                    "B. Karena bersin mengeluarkan uap tertahan di otak, sehingga merupakan nikmat penghilang bahaya yang layak disyukuri", 
+                    "C. Karena malaikat akan mencatatnya sebagai dosa jika tidak memuji", 
+                    "D. Karena itu adalah tradisi Arab yang diislamkan"
+                ],
+                correct: 1,
+                pembahasan: "Syarah menjelaskan: 'أذهبَ عنهُ الضررَ بنعمةِ العُطَاسِ، ثمَّ شرعَ لهُ الحمدَ الذي يثابُ عليهِ' (Allah menghilangkan bahayanya dengan nikmat bersin, kemudian disyariatkan baginya memuji yang dia diberi pahala atasnya)."
+            },
+            {
+                id: 9,
+                question: "Apa yang dilakukan Abu Daud (pemilik kitab Sunan) ketika mendengar orang bersin di tepi sungai saat dia berada di kapal?",
+                options: [
+                    "A. Dia mengabaikannya karena sedang berlayar", 
+                    "B. Dia menyewa perahu seharga satu dirham hanya untuk mendatangi dan mendoakan orang tersebut", 
+                    "C. Dia berteriak dari kapal untuk mendoakannya", 
+                    "D. Dia meminta nahkoda untuk mendoakannya"
+                ],
+                correct: 1,
+                pembahasan: "Syarah menyebutkan: 'فاكترَى قاربًا بدرهمٍ حتَّى جاءَ إلى العاطسِ فشمَّتهُ' (Dia menyewa perahu seharga satu dirham hingga mendatangi orang yang bersin lalu mendoakannya), karena berharap doanya dikabulkan."
+            },
+            {
+                id: 10,
+                question: "Menurut syarah, bagaimana pandangan jumhur ulama mengenai hukum menjenguk orang sakit (Iyadah)?",
+                options: [
+                    "A. Wajib 'Ain bagi setiap muslim", 
+                    "B. Mandub (Sunnah), bukan wajib", 
+                    "C. Makruh", 
+                    "D. Haram jika tidak ada hubungan kerabat"
+                ],
+                correct: 1,
+                pembahasan: "Syarah menyebutkan: 'وذهبَ الجمهورُ إلى أنَّهّا مندوبةٌ' (Jumhur ulama berpendapat bahwa menjenguk orang sakit adalah mandub/sunnah)."
+            }
+        ];
+
+        let userAnswers = {};
+
+        function renderQuiz() {
+            const container = document.getElementById('quiz-form');
+            container.innerHTML = '';
+            userAnswers = {};
+
+            quizData.forEach((q, index) => {
+                const optionsHTML = q.options.map((opt, optIndex) => `
+                    <div class="quiz-option glass-card p-4 rounded-lg border border-gray-700 flex items-center gap-3" 
+                         onclick="selectAnswer(${index}, ${optIndex}, this)" id="q${index}-opt${optIndex}">
+                        <div class="w-5 h-5 rounded-full border border-gray-500 flex items-center justify-center flex-shrink-0 option-circle transition-colors">
+                            <div class="w-2.5 h-2.5 rounded-full opacity-0 transition-all check-dot"></div>
+                        </div>
+                        <span class="text-gray-300 text-sm md:text-base">${opt}</span>
+                    </div>
+                `).join('');
+
+                const html = `
+                    <div class="glass-card rounded-xl p-6 md:p-8" id="question-${index}">
+                        <div class="flex gap-4 mb-4">
+                            <span class="bg-yellow-600 text-black font-bold text-sm w-8 h-8 rounded-full flex items-center justify-center flex-shrink-0">${index + 1}</span>
+                            <h3 class="text-white font-medium text-lg leading-snug">${q.question}</h3>
+                        </div>
+                        <div class="space-y-3 md:ml-12">
+                            ${optionsHTML}
+                        </div>
+                        <div class="pembahasan-box mt-4 md:ml-12 bg-yellow-900/10 border border-yellow-600/30 rounded-lg p-4" id="pembahasan-${index}">
+                            <p class="text-yellow-500 font-semibold text-sm mb-1 flex items-center gap-2">
+                                <svg class="w-4 h-4" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M13 16h-1v-4h-1m1-4h.01M21 12a9 9 0 11-18 0 9 9 0 0118 0z"></path></svg>
+                                Pembahasan:
+                            </p>
+                            <p class="text-gray-300 text-sm leading-relaxed">${q.pembahasan}</p>
+                        </div>
+                    </div>
+                `;
+                container.innerHTML += html;
+            });
+            
+            // Reset UI states
+            document.getElementById('score-card').classList.add('hidden');
+            document.getElementById('submit-container').classList.remove('hidden');
+            window.scrollTo({ top: 0, behavior: 'smooth' });
+        }
+
+        function selectAnswer(qIndex, optIndex, element) {
+            // Prevent changing answer after submission
+            if (document.getElementById('submit-container').classList.contains('hidden')) return;
+
+            userAnswers[qIndex] = optIndex;
+            
+            // Visual feedback for selection
+            const questionBlock = document.getElementById(`question-${qIndex}`);
+            const options = questionBlock.querySelectorAll('.quiz-option');
+            
+            options.forEach((opt, idx) => {
+                const dot = opt.querySelector('.check-dot');
+                const circle = opt.querySelector('.option-circle');
+                
+                if (idx === optIndex) {
+                    opt.style.borderColor = 'var(--gold-primary)';
+                    opt.style.background = 'rgba(212, 175, 55, 0.15)';
+                    circle.classList.add('border-yellow-500', 'bg-yellow-500/20');
+                    dot.classList.remove('opacity-0');
+                    dot.classList.add('bg-yellow-500');
+                } else {
+                    opt.style.borderColor = 'rgba(55, 65, 81, 1)'; // gray-700
+                    opt.style.background = 'transparent';
+                    circle.classList.remove('border-yellow-500', 'bg-yellow-500/20');
+                    dot.classList.add('opacity-0');
+                    dot.classList.remove('bg-yellow-500');
+                }
+            });
+        }
+
+        function submitQuiz() {
+            // Check if all questions are answered
+            if (Object.keys(userAnswers).length < quizData.length) {
+                const unanswered = quizData.length - Object.keys(userAnswers).length;
+                alert(`Anda belum menjawab ${unanswered} soal. Silakan lengkapi semua jawaban sebelum mengirim.`);
+                
+                // Scroll to first unanswered question
+                for (let i = 0; i < quizData.length; i++) {
+                    if (userAnswers[i] === undefined) {
+                        document.getElementById(`question-${i}`).scrollIntoView({ behavior: 'smooth', block: 'center' });
+                        document.getElementById(`question-${i}`).classList.add('ring-2', 'ring-red-500');
+                        setTimeout(() => {
+                            document.getElementById(`question-${i}`).classList.remove('ring-2', 'ring-red-500');
+                        }, 2000);
+                        break;
+                    }
+                }
+                return;
+            }
+
+            let score = 0;
+
+            quizData.forEach((q, index) => {
+                const questionBlock = document.getElementById(`question-${index}`);
+                const options = questionBlock.querySelectorAll('.quiz-option');
+                const pembahasanBox = document.getElementById(`pembahasan-${index}`);
+                const correctIndex = q.correct;
+                const userIndex = userAnswers[index];
+
+                // Disable further clicks
+                options.forEach(opt => opt.classList.add('disabled'));
+                options.forEach(opt => opt.onclick = null);
+
+                options.forEach((opt, idx) => {
+                    const dot = opt.querySelector('.check-dot');
+                    const circle = opt.querySelector('.option-circle');
+                    
+                    if (idx === correctIndex) {
+                        opt.classList.add('correct');
+                        circle.classList.add('border-green-500', 'bg-green-500/20');
+                        dot.classList.remove('opacity-0');
+                        dot.classList.add('bg-green-500');
+                    } else if (idx === userIndex && idx !== correctIndex) {
+                        opt.classList.add('wrong');
+                        circle.classList.add('border-red-500', 'bg-red-500/20');
+                        dot.classList.remove('opacity-0');
+                        dot.classList.add('bg-red-500');
+                    } else {
+                        opt.style.opacity = '0.4';
+                    }
+                });
+
+                if (userIndex === correctIndex) {
+                    score++;
+                }
+
+                // Show pembahasan
+                pembahasanBox.classList.add('active');
+            });
+
+            // Display Score
+            const scoreCard = document.getElementById('score-card');
+            const scoreDisplay = document.getElementById('score-display');
+            const scoreMessage = document.getElementById('score-message');
+            
+            scoreDisplay.textContent = `${score}/${quizData.length}`;
+            
+            if (score === 10) {
+                scoreMessage.textContent = "Mumtaz! Pemahaman Anda terhadap materi Bab 1 sangat sempurna.";
+                scoreMessage.className = "text-green-400 mb-6 font-semibold";
+            } else if (score >= 7) {
+                scoreMessage.textContent = "Jayyid Jiddan! Pemahaman Anda sudah baik, tingkatkan lagi pada bagian yang salah.";
+                scoreMessage.className = "text-yellow-400 mb-6 font-semibold";
+            } else if (score >= 5) {
+                scoreMessage.textContent = "Jayyid. Anda perlu membaca kembali syarah hadis pada bagian yang belum dipahami.";
+                scoreMessage.className = "text-orange-400 mb-6 font-semibold";
+            } else {
+                scoreMessage.textContent = "Perlu Muraja'ah. Silakan pelajari kembali materi Bab 1 dengan saksama.";
+                scoreMessage.className = "text-red-400 mb-6 font-semibold";
+            }
+
+            scoreCard.classList.remove('hidden');
+            document.getElementById('submit-container').classList.add('hidden');
+            
+            // Scroll to top to see score
+            window.scrollTo({ top: 0, behavior: 'smooth' });
+        }
+
+        function resetQuiz() {
+            renderQuiz();
+        }
+
+        // Initialize Quiz on Load
+        document.addEventListener('DOMContentLoaded', renderQuiz);
+    </script>
+</body>
+</html>

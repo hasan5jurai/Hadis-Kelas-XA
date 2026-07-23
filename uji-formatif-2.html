@@ -1,0 +1,358 @@
+<!DOCTYPE html>
+<html lang="id" class="scroll-smooth">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Uji Formatif Bab 2 | الحديث للفصل الرابع أ</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Amiri:ital,wght@0,400;0,700;1,400&family=Playfair+Display:ital,wght@0,400;0,700;1,400&family=Poppins:wght@300;400;500;600&display=swap" rel="stylesheet">
+    <script src="https://cdn.tailwindcss.com"></script>
+    <style>
+        :root { --gold-primary: #d4af37; --gold-light: #f1c40f; --gold-dark: #aa8c2c; --bg-dark: #0a0a0a; --bg-card: rgba(255, 255, 255, 0.03); }
+        body { background-color: var(--bg-dark); background-image: radial-gradient(circle at 10% 20%, rgba(212, 175, 55, 0.05) 0%, transparent 40%), radial-gradient(circle at 90% 80%, rgba(212, 175, 55, 0.05) 0%, transparent 40%); color: #f5f5f5; font-family: 'Poppins', sans-serif; }
+        .font-luxury { font-family: 'Playfair Display', serif; }
+        .font-arabic { font-family: 'Amiri', serif; line-height: 2.4; }
+        .glass-card { background: var(--bg-card); backdrop-filter: blur(12px); -webkit-backdrop-filter: blur(12px); border: 1px solid rgba(212, 175, 55, 0.15); box-shadow: 0 8px 32px 0 rgba(0, 0, 0, 0.3); transition: all 0.4s ease; }
+        .text-gold-gradient { background: linear-gradient(135deg, var(--gold-light) 0%, var(--gold-primary) 50%, var(--gold-dark) 100%); -webkit-background-clip: text; -webkit-text-fill-color: transparent; background-clip: text; }
+        .btn-luxury { background: linear-gradient(135deg, var(--gold-primary) 0%, var(--gold-dark) 100%); color: #000; font-weight: 600; transition: all 0.3s ease; }
+        .btn-luxury:hover { box-shadow: 0 0 20px rgba(212, 175, 55, 0.4); transform: scale(1.02); }
+        .quiz-option { transition: all 0.3s ease; cursor: pointer; }
+        .quiz-option:hover:not(.disabled) { background: rgba(212, 175, 55, 0.1); border-color: var(--gold-primary); }
+        .quiz-option.correct { background: rgba(34, 197, 94, 0.2) !important; border-color: #22c55e !important; color: #86efac !important; }
+        .quiz-option.wrong { background: rgba(239, 68, 68, 0.2) !important; border-color: #ef4444 !important; color: #fca5a5 !important; }
+        .quiz-option.disabled { cursor: not-allowed; opacity: 0.6; }
+        .pembahasan-box { max-height: 0; overflow: hidden; transition: max-height 0.5s ease-out, opacity 0.5s ease; opacity: 0; }
+        .pembahasan-box.active { max-height: 500px; opacity: 1; }
+        .score-card { animation: slideDown 0.6s cubic-bezier(0.4, 0, 0.2, 1); }
+        @keyframes slideDown { from { opacity: 0; transform: translateY(-20px); } to { opacity: 1; transform: translateY(0); } }
+    </style>
+</head>
+<body class="antialiased">
+
+    <nav class="sticky top-0 z-50 glass-card border-b border-yellow-900/20 px-4 py-4">
+        <div class="max-w-6xl mx-auto flex justify-between items-center">
+            <div class="flex items-center gap-4">
+                <a href="index.html" class="flex items-center gap-2 text-gray-300 hover:text-yellow-500 transition-colors group text-sm">
+                    <svg class="w-5 h-5 group-hover:-translate-x-1 transition-transform" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M3 12l2-2m0 0l7-7 7 7M5 10v10a1 1 0 001 1h3m10-11l2 2m-2-2v10a1 1 0 01-1 1h-3m-6 0a1 1 0 001-1v-4a1 1 0 011-1h2a1 1 0 011 1v4a1 1 0 001 1m-6 0h6"></path></svg>
+                    Beranda
+                </a>
+                <span class="text-gray-600">|</span>
+                <a href="2.html" class="flex items-center gap-2 text-gray-300 hover:text-yellow-500 transition-colors group text-sm">
+                    <svg class="w-5 h-5 group-hover:-translate-x-1 transition-transform" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M10 19l-7-7m0 0l7-7m-7 7h18"></path></svg>
+                    Materi Bab 2
+                </a>
+            </div>
+            <div class="hidden md:block text-right">
+                <p class="text-xs text-gray-500 uppercase tracking-widest">Uji Formatif</p>
+                <p class="text-sm font-semibold text-yellow-600">MAS Diniyah Limo Jurai</p>
+            </div>
+        </div>
+    </nav>
+
+    <header class="py-12 px-4 text-center">
+        <div class="max-w-3xl mx-auto">
+            <span class="inline-block px-4 py-1 rounded-full border border-yellow-600/30 bg-yellow-600/10 text-yellow-500 text-sm tracking-widest uppercase mb-4">Evaluasi Pembelajaran</span>
+            <h1 class="font-luxury text-4xl md:text-5xl font-bold text-gold-gradient mb-4">Uji Formatif Bab 2</h1>
+            <p class="text-gray-400 text-lg">Melihat ke Bawah (Syukur atas Nikmat): Matan, Terjemahan, dan Syarah Subulus Salam</p>
+        </div>
+    </header>
+
+    <main class="max-w-4xl mx-auto px-4 pb-20 space-y-8">
+        <div id="score-card" class="hidden score-card glass-card rounded-2xl p-8 text-center border-2 border-yellow-600/30 mb-8">
+            <h2 class="font-luxury text-3xl text-white mb-2">Hasil Evaluasi Anda</h2>
+            <div class="text-6xl font-bold text-gold-gradient my-4" id="score-display">0/10</div>
+            <p class="text-gray-400 mb-6" id="score-message">Teruslah belajar untuk meningkatkan pemahaman Anda.</p>
+            <button onclick="resetQuiz()" class="btn-luxury px-8 py-3 rounded-full text-sm font-bold inline-flex items-center gap-2">
+                <svg class="w-4 h-4" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M4 4v5h.582m15.356 2A8.001 8.001 0 004.582 9m0 0H9m11 11v-5h-.581m0 0a8.003 8.003 0 01-15.357-2m15.357 2H15"></path></svg>
+                Ulangi Uji Formatif
+            </button>
+        </div>
+
+        <form id="quiz-form" class="space-y-6"></form>
+
+        <div class="text-center pt-8" id="submit-container">
+            <button onclick="submitQuiz()" class="btn-luxury px-10 py-4 rounded-full text-lg font-bold inline-flex items-center gap-3 shadow-lg shadow-yellow-900/20">
+                <svg class="w-6 h-6" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M9 12l2 2 4-4m6 2a9 9 0 11-18 0 9 9 0 0118 0z"></path></svg>
+                Kirim Jawaban & Lihat Hasil
+            </button>
+            <p class="text-gray-500 text-sm mt-4">Pastikan Anda telah menjawab semua 10 soal sebelum mengirim.</p>
+        </div>
+    </main>
+
+    <footer class="py-12 px-4 border-t border-yellow-900/20 text-center text-gray-500 text-sm bg-black/40">
+        <p class="font-luxury text-yellow-600 text-lg mb-2">الحديث للفصل الرابع أ</p>
+        <p>&copy; 2026 MAS Diniyah Limo Jurai. Hak Cipta Dilindungi.</p>
+        <p class="mt-2">Penulis: In’amul Hasan, S.Ag., M.Si. | Kontak: inamul.hasan@ui.ac.id</p>
+    </footer>
+
+    <script>
+        const quizData = [
+            {
+                id: 1,
+                question: "Menurut syarah Imam As-San'ani, tujuan utama hadis ini adalah...",
+                options: [
+                    "A. Mengarahkan hamba untuk mensyukuri nikmat",
+                    "B. Melarang manusia untuk memiliki harta",
+                    "C. Menyuruh manusia untuk selalu sakit agar sabar",
+                    "D. Mengajarkan cara mengumpulkan harta dunia"
+                ],
+                correct: 0,
+                pembahasan: "Syarah membuka dengan: 'الحديثُ إرشادُ للعبدِ إلى ما يشكرُ بهِ النعمةَ' (Hadis ini merupakan petunjuk bagi hamba kepada apa yang dia mensyukuri nikmat dengannya)."
+            },
+            {
+                id: 2,
+                question: "Makna 'من هو أسفل من الناظر في الدنيا' (orang yang berada di bawah dari orang yang melihat dalam urusan dunia) menurut syarah adalah...",
+                options: [
+                    "A. Orang yang lebih kaya dan berkuasa",
+                    "B. Orang yang tertimpa musibah dan penyakit",
+                    "C. Orang yang lebih pintar secara akademis",
+                    "D. Orang yang memiliki jabatan lebih tinggi"
+                ],
+                correct: 1,
+                pembahasan: "Syarah menjelaskan: 'فينظرُ إلى المبتلَى بالأسقامِ' (maka dia melihat kepada orang yang tertimpa musibah dengan penyakit)."
+            },
+            {
+                id: 3,
+                question: "Apa yang seharusnya dilakukan seseorang saat melihat orang yang memiliki kekurangan fisik (buta, tuli, atau bisu)?",
+                options: [
+                    "A. Merasa sedih dan putus asa",
+                    "B. Menghindari mereka selamanya",
+                    "C. Beralih memandang keselamatan diri dari aib-aib tersebut",
+                    "D. Merasa bangga dan sombong atas diri sendiri"
+                ],
+                correct: 2,
+                pembahasan: "Syarah menyebutkan: 'وينتقلُ إلى ما هوَ فيهِ منَ السلامةِ عنْ تلكَ العاهاتِ' (dan dia beralih kepada apa yang dia berada di dalamnya dari keselamatan dari aib-aib tersebut)."
+            },
+            {
+                id: 4,
+                question: "Bagaimana sikap yang benar saat melihat orang yang cinta dunia dan menahan hak orang lain, menurut syarah?",
+                options: [
+                    "A. Iri dengan kekayaannya",
+                    "B. Menyadari bahwa sedikitnya harta berarti sedikitnya tanggung jawab (تبعة) di dunia dan akhirat",
+                    "C. Ikut mengumpulkan harta dengan cara apapun",
+                    "D. Memutuskan hubungan baik dengannya secara kasar"
+                ],
+                correct: 1,
+                pembahasan: "Syarah menjelaskan: 'فيعلم أنهُ قدْ فضلَ عليه بالإقلالِ، وأنعمَ عليهِ بقلةِ تبعةِ الأموالِ في الحالِ والمآلِ' (maka dia mengetahui bahwa dia telah dilebihkan dengan sedikitnya harta, dan diberi nikmat dengan sedikitnya tanggung jawab harta di dunia dan akhirat)."
+            },
+            {
+                id: 5,
+                question: "Apa hasil dari 'النظر الأول' (pandangan pertama: melihat ke bawah dalam urusan dunia)?",
+                options: [
+                    "A. Merasa sombong dan tinggi hati",
+                    "B. Merasa malu kepada Allah",
+                    "C. Mensyukuri nikmat Allah yang diberikan kepadanya",
+                    "D. Merasa iri dengan orang lain"
+                ],
+                correct: 2,
+                pembahasan: "Syarah menyatakan: 'فبالنظرِ الأولِ يشكرُ ما للَّهِ عليهِ منَ النعمِ' (maka dengan pandangan pertama, dia mensyukuri apa yang bagi Allah atasnya dari nikmat-nikmat)."
+            },
+            {
+                id: 6,
+                question: "Apa hasil dari 'النظر الثاني' (pandangan kedua: melihat ke atas dalam urusan agama)?",
+                options: [
+                    "A. Merasa puas dengan ibadah yang sudah dilakukan",
+                    "B. Merasa malu kepada Allah dan segera mengetuk pintu taubat dengan penyesalan",
+                    "C. Merasa bahwa agamanya sudah paling sempurna",
+                    "D. Menyalahkan orang lain atas kekurangannya"
+                ],
+                correct: 1,
+                pembahasan: "Syarah menjelaskan: 'وبالنظرِ الثاني يستحْيي منْ مولاهُ ويقرعُ بابَ المتابِ بأناملِ الندمِ' (dan dengan pandangan kedua, dia merasa malu dari Tuhannya dan mengetuk pintu taubat dengan ujung jari penyesalan)."
+            },
+            {
+                id: 7,
+                question: "Mengapa seseorang yang tertimpa cobaan (baik kebaikan atau keburukan) diperintahkan untuk melihat orang yang cobaannya lebih berat?",
+                options: [
+                    "A. Agar bisa tertawa atas penderitaan orang lain",
+                    "B. Agar dia terhibur (يتسلَّى) dan mensyukuri kondisinya saat ini",
+                    "C. Agar dia merasa lebih hebat dari orang lain",
+                    "D. Agar dia berhenti beribadah"
+                ],
+                correct: 1,
+                pembahasan: "Syarah menyebutkan: 'إلا ويجدُ مَنْ هو أعظمُ منهُ بليةً فيتسلَّى بهِ ويشكرُ ما هوَ فيهِ' (kecuali dia akan menemukan orang yang lebih besar bala'nya, maka dia terhibur dengannya dan mensyukuri apa yang dia berada di dalamnya)."
+            },
+            {
+                id: 8,
+                question: "Makna frasa 'وتقرُّ بما أعطاهُ ربُّه العَيْنُ' dalam syarah adalah...",
+                options: [
+                    "A. Matanya menjadi tenang dengan apa yang diberikan Tuhannya",
+                    "B. Telinganya mendengar berita gembira",
+                    "C. Hatinya menjadi keras dan tidak peduli",
+                    "D. Tangannya menerima harta yang banyak"
+                ],
+                correct: 0,
+                pembahasan: "Frasa ini berarti 'dan matanya menjadi tenang (puas) dengan apa yang diberikan Tuhannya', menunjukkan rasa qana'ah (merasa cukup)."
+            },
+            {
+                id: 9,
+                question: "Hadis penguat yang disebutkan di akhir syarah diriwayatkan oleh Imam Muslim dari...",
+                options: [
+                    "A. Abdullah bin Umar",
+                    "B. Anas bin Malik",
+                    "C. Abu Hurairah",
+                    "D. Aisyah ra."
+                ],
+                correct: 2,
+                pembahasan: "Syarah menutup dengan: 'وقدْ أخرجَ مسلمٌ منْ حديثٍ أبي هريرةَ مرفوعًا' (Dan sungguh telah mengeluarkan Muslim dari hadis Abu Hurairah secara marfu')."
+            },
+            {
+                id: 10,
+                question: "Kesimpulan syarah tentang kombinasi dua pandangan (melihat ke bawah dalam dunia, melihat ke atas dalam agama) adalah...",
+                options: [
+                    "A. Membuat seseorang menjadi bingung dan ragu-ragu",
+                    "B. Membuat seseorang gembira dengan nikmat Allah pada pandangan pertama, dan patah semangat (karena malu) kepada Allah pada pandangan kedua",
+                    "C. Membuat seseorang menjadi sombong secara spiritual",
+                    "D. Membuat seseorang tidak peduli dengan urusan dunia dan akhirat"
+                ],
+                correct: 1,
+                pembahasan: "Syarah menyimpulkan: 'فهو بالأولِ مسرورٌ بنعمةِ اللَّهِ عليه، وفي الثاني منكسرُ النفسِ حياءً منْ مولاهُ' (maka dia dengan yang pertama gembira dengan nikmat Allah atasnya, dan dalam yang kedua patah semangat jiwanya karena malu dari Tuhannya)."
+            }
+        ];
+
+        let userAnswers = {};
+
+        function renderQuiz() {
+            const container = document.getElementById('quiz-form');
+            container.innerHTML = '';
+            userAnswers = {};
+
+            quizData.forEach((q, index) => {
+                const optionsHTML = q.options.map((opt, optIndex) => `
+                    <div class="quiz-option glass-card p-4 rounded-lg border border-gray-700 flex items-center gap-3" 
+                         onclick="selectAnswer(${index}, ${optIndex}, this)" id="q${index}-opt${optIndex}">
+                        <div class="w-5 h-5 rounded-full border border-gray-500 flex items-center justify-center flex-shrink-0 option-circle transition-colors">
+                            <div class="w-2.5 h-2.5 rounded-full opacity-0 transition-all check-dot"></div>
+                        </div>
+                        <span class="text-gray-300 text-sm md:text-base">${opt}</span>
+                    </div>
+                `).join('');
+
+                const html = `
+                    <div class="glass-card rounded-xl p-6 md:p-8" id="question-${index}">
+                        <div class="flex gap-4 mb-4">
+                            <span class="bg-yellow-600 text-black font-bold text-sm w-8 h-8 rounded-full flex items-center justify-center flex-shrink-0">${index + 1}</span>
+                            <h3 class="text-white font-medium text-lg leading-snug">${q.question}</h3>
+                        </div>
+                        <div class="space-y-3 md:ml-12">
+                            ${optionsHTML}
+                        </div>
+                        <div class="pembahasan-box mt-4 md:ml-12 bg-yellow-900/10 border border-yellow-600/30 rounded-lg p-4" id="pembahasan-${index}">
+                            <p class="text-yellow-500 font-semibold text-sm mb-1 flex items-center gap-2">
+                                <svg class="w-4 h-4" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M13 16h-1v-4h-1m1-4h.01M21 12a9 9 0 11-18 0 9 9 0 0118 0z"></path></svg>
+                                Pembahasan:
+                            </p>
+                            <p class="text-gray-300 text-sm leading-relaxed">${q.pembahasan}</p>
+                        </div>
+                    </div>
+                `;
+                container.innerHTML += html;
+            });
+            
+            document.getElementById('score-card').classList.add('hidden');
+            document.getElementById('submit-container').classList.remove('hidden');
+            window.scrollTo({ top: 0, behavior: 'smooth' });
+        }
+
+        function selectAnswer(qIndex, optIndex, element) {
+            if (document.getElementById('submit-container').classList.contains('hidden')) return;
+            userAnswers[qIndex] = optIndex;
+            
+            const questionBlock = document.getElementById(`question-${qIndex}`);
+            const options = questionBlock.querySelectorAll('.quiz-option');
+            
+            options.forEach((opt, idx) => {
+                const dot = opt.querySelector('.check-dot');
+                const circle = opt.querySelector('.option-circle');
+                
+                if (idx === optIndex) {
+                    opt.style.borderColor = 'var(--gold-primary)';
+                    opt.style.background = 'rgba(212, 175, 55, 0.15)';
+                    circle.classList.add('border-yellow-500', 'bg-yellow-500/20');
+                    dot.classList.remove('opacity-0');
+                    dot.classList.add('bg-yellow-500');
+                } else {
+                    opt.style.borderColor = 'rgba(55, 65, 81, 1)';
+                    opt.style.background = 'transparent';
+                    circle.classList.remove('border-yellow-500', 'bg-yellow-500/20');
+                    dot.classList.add('opacity-0');
+                    dot.classList.remove('bg-yellow-500');
+                }
+            });
+        }
+
+        function submitQuiz() {
+            if (Object.keys(userAnswers).length < quizData.length) {
+                const unanswered = quizData.length - Object.keys(userAnswers).length;
+                alert(`Anda belum menjawab ${unanswered} soal. Silakan lengkapi semua jawaban sebelum mengirim.`);
+                for (let i = 0; i < quizData.length; i++) {
+                    if (userAnswers[i] === undefined) {
+                        document.getElementById(`question-${i}`).scrollIntoView({ behavior: 'smooth', block: 'center' });
+                        document.getElementById(`question-${i}`).classList.add('ring-2', 'ring-red-500');
+                        setTimeout(() => document.getElementById(`question-${i}`).classList.remove('ring-2', 'ring-red-500'), 2000);
+                        break;
+                    }
+                }
+                return;
+            }
+
+            let score = 0;
+            quizData.forEach((q, index) => {
+                const questionBlock = document.getElementById(`question-${index}`);
+                const options = questionBlock.querySelectorAll('.quiz-option');
+                const pembahasanBox = document.getElementById(`pembahasan-${index}`);
+                const correctIndex = q.correct;
+                const userIndex = userAnswers[index];
+
+                options.forEach(opt => { opt.classList.add('disabled'); opt.onclick = null; });
+
+                options.forEach((opt, idx) => {
+                    const dot = opt.querySelector('.check-dot');
+                    const circle = opt.querySelector('.option-circle');
+                    if (idx === correctIndex) {
+                        opt.classList.add('correct');
+                        circle.classList.add('border-green-500', 'bg-green-500/20');
+                        dot.classList.remove('opacity-0'); dot.classList.add('bg-green-500');
+                    } else if (idx === userIndex && idx !== correctIndex) {
+                        opt.classList.add('wrong');
+                        circle.classList.add('border-red-500', 'bg-red-500/20');
+                        dot.classList.remove('opacity-0'); dot.classList.add('bg-red-500');
+                    } else {
+                        opt.style.opacity = '0.4';
+                    }
+                });
+
+                if (userIndex === correctIndex) score++;
+                pembahasanBox.classList.add('active');
+            });
+
+            const scoreCard = document.getElementById('score-card');
+            const scoreDisplay = document.getElementById('score-display');
+            const scoreMessage = document.getElementById('score-message');
+            
+            scoreDisplay.textContent = `${score}/${quizData.length}`;
+            
+            if (score === 10) {
+                scoreMessage.textContent = "Mumtaz! Pemahaman Anda terhadap materi Bab 2 sangat sempurna.";
+                scoreMessage.className = "text-green-400 mb-6 font-semibold";
+            } else if (score >= 7) {
+                scoreMessage.textContent = "Jayyid Jiddan! Pemahaman Anda sudah baik, tingkatkan lagi pada bagian yang salah.";
+                scoreMessage.className = "text-yellow-400 mb-6 font-semibold";
+            } else if (score >= 5) {
+                scoreMessage.textContent = "Jayyid. Anda perlu membaca kembali syarah hadis pada bagian yang belum dipahami.";
+                scoreMessage.className = "text-orange-400 mb-6 font-semibold";
+            } else {
+                scoreMessage.textContent = "Perlu Muraja'ah. Silakan pelajari kembali materi Bab 2 dengan saksama.";
+                scoreMessage.className = "text-red-400 mb-6 font-semibold";
+            }
+
+            scoreCard.classList.remove('hidden');
+            document.getElementById('submit-container').classList.add('hidden');
+            window.scrollTo({ top: 0, behavior: 'smooth' });
+        }
+
+        function resetQuiz() { renderQuiz(); }
+        document.addEventListener('DOMContentLoaded', renderQuiz);
+    </script>
+</body>
+</html>

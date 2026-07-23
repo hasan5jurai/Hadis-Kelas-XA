@@ -1,0 +1,333 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Bab 8: Salam Jamaah dan Pengecualian | الحديث للفصل الرابع أ</title>
+    <style>
+        :root {
+            --hitam: #000000;
+            --kuning: #FFD700;
+            --emas: #D4AF37;
+            --putih: #FFFFFF;
+        }
+        body {
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+            background-color: var(--putih);
+            color: var(--hitam);
+            line-height: 1.8;
+            margin: 0;
+            padding: 0;
+        }
+        header, footer {
+            background-color: var(--hitam);
+            color: var(--kuning);
+            padding: 2rem 1rem;
+            text-align: center;
+            border-bottom: 3px solid var(--emas);
+        }
+        footer {
+            border-bottom: none;
+            border-top: 3px solid var(--emas);
+            margin-top: 3rem;
+        }
+        header nav a {
+            color: var(--emas);
+            text-decoration: none;
+            font-weight: bold;
+            font-size: 1.1em;
+            border: 1px solid var(--emas);
+            padding: 8px 16px;
+            border-radius: 4px;
+            transition: all 0.3s;
+        }
+        header nav a:hover {
+            background-color: var(--kuning);
+            color: var(--hitam);
+        }
+        header h1 { font-size: 1.8em; margin: 0.5rem 0; color: var(--kuning); }
+        header h2, header h3 { font-weight: 400; margin: 0.3rem 0; color: var(--putih); }
+        
+        main {
+            max-width: 850px;
+            margin: 2rem auto;
+            padding: 0 1.5rem;
+        }
+        section {
+            background: var(--putih);
+            border: 1px solid var(--emas);
+            border-radius: 8px;
+            padding: 2rem;
+            margin-bottom: 2rem;
+            box-shadow: 0 4px 8px rgba(0, 0, 0, 0.05);
+        }
+        h3 {
+            color: var(--hitam);
+            border-bottom: 2px solid var(--emas);
+            padding-bottom: 0.5rem;
+            margin-top: 0;
+        }
+        .arabic-text {
+            font-family: 'Amiri', 'Scheherazade New', serif;
+            font-size: 1.4em;
+            line-height: 2.4;
+            direction: rtl;
+            text-align: right;
+            color: var(--hitam);
+        }
+        .translation {
+            font-style: italic;
+            color: #333;
+            border-right: 4px solid var(--emas);
+            padding-right: 1rem;
+            margin: 1rem 0;
+        }
+        
+        .syarah-instruction {
+            background-color: var(--hitam);
+            border: 1px solid var(--emas);
+            color: var(--kuning);
+            padding: 1rem;
+            border-radius: 6px;
+            margin-bottom: 1.5rem;
+            font-size: 0.95em;
+            text-align: center;
+        }
+        .tooltip {
+            color: var(--emas);
+            font-weight: bold;
+            border-bottom: 1px dotted var(--emas);
+            cursor: help;
+            position: relative;
+            display: inline-block;
+        }
+        .tooltip::after {
+            content: attr(data-meaning);
+            position: absolute;
+            bottom: 130%;
+            left: 50%;
+            transform: translateX(-50%);
+            background-color: var(--hitam);
+            color: var(--kuning);
+            padding: 6px 12px;
+            border-radius: 4px;
+            font-size: 0.85rem;
+            white-space: nowrap;
+            z-index: 1000;
+            box-shadow: 0 4px 6px rgba(0, 0, 0, 0.3);
+            font-family: 'Segoe UI', sans-serif;
+            font-weight: normal;
+            opacity: 0;
+            visibility: hidden;
+            transition: opacity 0.2s, visibility 0.2s;
+            pointer-events: none;
+            border: 1px solid var(--emas);
+        }
+        .tooltip:hover::after, .tooltip.active::after {
+            opacity: 1;
+            visibility: visible;
+        }
+
+        .faedah-item {
+            display: flex;
+            gap: 1rem;
+            margin-bottom: 1.5rem;
+            align-items: flex-start;
+        }
+        .faedah-number {
+            background-color: var(--hitam);
+            color: var(--kuning);
+            width: 36px;
+            height: 36px;
+            border-radius: 50%;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            font-weight: bold;
+            flex-shrink: 0;
+            font-family: 'Amiri', serif;
+            font-size: 1.2em;
+            border: 1px solid var(--emas);
+        }
+        .faedah-text .arabic {
+            font-family: 'Amiri', serif;
+            font-size: 1.2em;
+            color: var(--hitam);
+            margin: 0 0 0.3rem 0;
+            direction: rtl;
+            text-align: right;
+            font-weight: bold;
+        }
+        .faedah-text .translation {
+            border-right: none;
+            padding-right: 0;
+            font-style: normal;
+            color: #333;
+            margin: 0;
+        }
+
+        .btn {
+            display: inline-block;
+            padding: 12px 24px;
+            background-color: var(--hitam);
+            color: var(--kuning);
+            text-decoration: none;
+            border-radius: 6px;
+            font-weight: bold;
+            border: 2px solid var(--emas);
+            transition: all 0.3s;
+        }
+        .btn:hover { 
+            background-color: var(--kuning); 
+            color: var(--hitam);
+        }
+
+        footer a { color: var(--emas); text-decoration: none; }
+        footer a:hover { color: var(--kuning); }
+    </style>
+</head>
+<body>
+    <header>
+        <nav>
+            <a href="index.html">← Kembali ke Beranda</a>
+        </nav>
+        <h1>الحديث للفصل الرابع أ</h1>
+        <h2>MAS Diniyah Limo Jurai</h2>
+        <h3>Kitabul Jami' - Bab Al-Adab</h3>
+        <h2 style="color: var(--kuning); font-weight: bold;">Bab 8: Salam Jamaah dan Pengecualian (Salam al-Jama'ah)</h2>
+    </header>
+
+    <main>
+        <section id="matan">
+            <h3>Matan Hadis</h3>
+            <p class="arabic-text">
+                عَنْ عَلِيٍّ رضي الله عنه وَكَرَّمَ اللَّهُ وَجْهَهُ قَالَ: قَالَ رَسُولُ اللَّهِ صلى الله عليه وسلم: «يُجْزِئُ عَنِ الْجَمَاعَةِ إِذَا مَرُّوا أَنْ يُسَلِّمَ أَحَدُهُمْ، وَيُجْزِئُ عَنِ الْجَمَاعَةِ أَنْ يَرُدَّ أَحَدُهُمْ» (رواه أحمد والبيهقي)
+            </p>
+        </section>
+
+        <section id="terjemahan">
+            <h3>Terjemahan</h3>
+            <p class="translation">
+                "Dari Ali ra. -semoga Allah memuliakan wajahnya- ia berkata: Rasulullah saw. bersabda: 'Cukuplah bagi suatu kelompok jika mereka melewati (orang lain) salah seorang dari mereka memberi salam, dan cukuplah bagi suatu kelompok menjawab salam salah seorang dari mereka.'" (HR. Ahmad dan Al-Baihaqi)
+            </p>
+        </section>
+
+        <section id="syarah">
+            <h3>Syarah Kitab Subulus Salam (Lengkap)</h3>
+            <p>Karya: Imam Muhammad bin Ismail As-San'ani</p>
+            <div class="syarah-instruction">
+                💡 <strong>Petunjuk:</strong> Arahkan kursor (atau ketuk di layar HP) pada <span style="color: var(--kuning); font-weight: bold; border-bottom: 1px dotted var(--kuning);">setiap kata/kalimah berwarna emas</span> untuk melihat terjemahannya.
+            </div>
+            
+            <div class="arabic-text">
+                <p>
+                    (<span class="tooltip" data-meaning="Dan dari">وعنْ</span> <span class="tooltip" data-meaning="Ali">عليٍّ</span> - <span class="tooltip" data-meaning="semoga Allah meridhainya">رضي الله عنه</span> - <span class="tooltip" data-meaning="dan memuliakan wajahnya">وكرَّم الله وجهه</span> <span class="tooltip" data-meaning="ia berkata">قالَ</span>: <span class="tooltip" data-meaning="Bersabda">قالَ</span> <span class="tooltip" data-meaning="Rasulullah">رسولُ</span> <span class="tooltip" data-meaning="Allah">اللَّهِ</span> - <span class="tooltip" data-meaning="semoga shalawat...">صلى الله عليه وسلم</span> -: <span class="tooltip" data-meaning="Cukuplah">يجزئُ</span> <span class="tooltip" data-meaning="atas">عنِ</span> <span class="tooltip" data-meaning="kelompok">الجماعةِ</span> <span class="tooltip" data-meaning="jika">إذا</span> <span class="tooltip" data-meaning="mereka melewati">مرُّوا</span> <span class="tooltip" data-meaning="bahwa memberi salam">أنْ يسلِّمَ</span> <span class="tooltip" data-meaning="salah seorang">أحدُهم</span>، <span class="tooltip" data-meaning="dan cukuplah">ويجزئُ</span> <span class="tooltip" data-meaning="atas">عنِ</span> <span class="tooltip" data-meaning="kelompok">الجماعةِ</span> <span class="tooltip" data-meaning="bahwa menjawab">أنْ يردَّ</span> <span class="tooltip" data-meaning="salah seorang">أحدُهم</span>. <span class="tooltip" data-meaning="Diriwayatkan">رواهُ</span> <span class="tooltip" data-meaning="Ahmad">أحمدُ</span>، <span class="tooltip" data-meaning="dan">و</span> <span class="tooltip" data-meaning="Al-Baihaqi">البيهقيُّ</span>).
+                </p>
+                
+                <p>
+                    <span class="tooltip" data-meaning="Di dalamnya">فيهِ</span> <span class="tooltip" data-meaning="bahwa">أنهُ</span> <span class="tooltip" data-meaning="cukuplah">يجزئُ</span> <span class="tooltip" data-meaning="salam">تسليمُ</span> <span class="tooltip" data-meaning="satu orang">الواحدِ</span> <span class="tooltip" data-meaning="atas">عنِ</span> <span class="tooltip" data-meaning="kelompok">الجماعةِ</span> <span class="tooltip" data-meaning="memulai">ابتداءً</span> <span class="tooltip" data-meaning="dan">و</span> <span class="tooltip" data-meaning="menjawab">ردًّا</span>. <span class="tooltip" data-meaning="berkata">قالَ</span> <span class="tooltip" data-meaning="An-Nawawi">النوويُّ</span> <span class="tooltip" data-meaning="8">(٨)</span>: <span class="tooltip" data-meaning="dikecualikan">يُسْتَثْنَى</span> <span class="tooltip" data-meaning="dari keumuman">منْ العمومِ</span> <span class="tooltip" data-meaning="memulai salam">بابتداءِ السلامِ</span> <span class="tooltip" data-meaning="orang yang">مَنْ كانَ</span> <span class="tooltip" data-meaning="makan">يأكلُ</span>، <span class="tooltip" data-meaning="atau">أوْ</span> <span class="tooltip" data-meaning="minum">يشربُ</span> <span class="tooltip" data-meaning="atau">أوْ</span> <span class="tooltip" data-meaning="berjima'">يجامعُ</span>، <span class="tooltip" data-meaning="atau">أوْ</span> <span class="tooltip" data-meaning="berada">كانَ</span> <span class="tooltip" data-meaning="di tempat buang air">في الخلاءِ</span>، <span class="tooltip" data-meaning="atau">أوْ</span> <span class="tooltip" data-meaning="di kamar mandi">في الحمام</span>، <span class="tooltip" data-meaning="atau">أوْ</span> <span class="tooltip" data-meaning="tidur">نائمًا</span>، <span class="tooltip" data-meaning="atau">أوْ</span> <span class="tooltip" data-meaning="mengantuk">ناعِسًا</span>، <span class="tooltip" data-meaning="atau">أوْ</span> <span class="tooltip" data-meaning="shalat">مصلّيًا</span> <span class="tooltip" data-meaning="9">(٩)</span>، <span class="tooltip" data-meaning="atau">أوْ</span> <span class="tooltip" data-meaning="mengumandangkan azan">مؤذِّنًا</span> <span class="tooltip" data-meaning="selama">ما دامَ</span> <span class="tooltip" data-meaning="terikat">متلبّسًا</span> <span class="tooltip" data-meaning="dengan sesuatu">بشيءٍ</span> <span class="tooltip" data-meaning="dari">مما</span> <span class="tooltip" data-meaning="disebutkan">ذُكِرَ</span>، <span class="tooltip" data-meaning="namun">إلَّا أَنَّ</span> <span class="tooltip" data-meaning="salam">السلامَ</span> <span class="tooltip" data-meaning="kepada">على</span> <span class="tooltip" data-meaning="orang yang">مَنْ كانَ</span> <span class="tooltip" data-meaning="di kamar mandi">في الحمامِ</span> <span class="tooltip" data-meaning="sesungguhnya">إنَّما</span> <span class="tooltip" data-meaning="dibenci">كُرِهَ</span> <span class="tooltip" data-meaning="jika">إذا</span> <span class="tooltip" data-meaning="tidak">لم يكنْ</span> <span class="tooltip" data-meaning="memakai">عليهِ</span> <span class="tooltip" data-meaning="kain penutup">إزارٌ</span>، <span class="tooltip" data-meaning="dan selainnya">وإلَّا</span> <span class="tooltip" data-meaning="tidak">فلا</span> <span class="tooltip" data-meaning="kebencian">كَراهةَ</span>.
+                </p>
+                
+                <p>
+                    <span class="tooltip" data-meaning="Adapun">وأما</span> <span class="tooltip" data-meaning="salam">السلامُ</span> <span class="tooltip" data-meaning="saat">حالَ</span> <span class="tooltip" data-meaning="khutbah">الخطبةِ</span> <span class="tooltip" data-meaning="di hari">في</span> <span class="tooltip" data-meaning="Jumat">الجمعةِ</span> [<span class="tooltip" data-meaning="dibenci">فيكرهُ</span>] <span class="tooltip" data-meaning="10">(١٠)</span> <span class="tooltip" data-meaning="karena">للأمرِ</span> <span class="tooltip" data-meaning="untuk diam">بالإنصاتِ</span>، <span class="tooltip" data-meaning="maka jika">فلوْ</span> <span class="tooltip" data-meaning="memberi salam">سلَّمَ</span> <span class="tooltip" data-meaning="tidak wajib">لم</span> [<span class="tooltip" data-meaning="menjawabnya">يجبِ الردُّ عليهِ</span>] <span class="tooltip" data-meaning="1">(١)</span> <span class="tooltip" data-meaning="menurut">عندَ</span> <span class="tooltip" data-meaning="orang yang">مَنْ قالَ</span> [<span class="tooltip" data-meaning="diam itu wajib">الإنصاتُ واجبٌ</span>] <span class="tooltip" data-meaning="2">(٢)</span>. [<span class="tooltip" data-meaning="dan wajib">ويجبُ عندَ</span>] <span class="tooltip" data-meaning="3">(٣)</span> <span class="tooltip" data-meaning="orang yang">مَنْ قالَ</span> <span class="tooltip" data-meaning="bahwa">بأنهُ</span> <span class="tooltip" data-meaning="sunnah">سنةٌ</span>، <span class="tooltip" data-meaning="dan atas">وعلى</span> <span class="tooltip" data-meaning="dua pandangan">الوجهينِ</span> <span class="tooltip" data-meaning="tidak">لا</span> <span class="tooltip" data-meaning="sepatutnya">ينبغي</span> <span class="tooltip" data-meaning="bahwa menjawab">أنْ يردَّ</span> <span class="tooltip" data-meaning="lebih dari">أكثرُ</span> <span class="tooltip" data-meaning="satu orang">منْ واحدٍ</span>.
+                </p>
+                
+                <p>
+                    <span class="tooltip" data-meaning="Adapun">وأما</span> <span class="tooltip" data-meaning="orang yang sibuk">المشتغلُ</span> <span class="tooltip" data-meaning="dengan membaca">بقراءةِ</span> <span class="tooltip" data-meaning="Al-Quran">القرآنِ</span> <span class="tooltip" data-meaning="maka berkata">فقالَ</span> <span class="tooltip" data-meaning="Al-Wahidi">الواحديُّ</span> <span class="tooltip" data-meaning="4">(٤)</span>: <span class="tooltip" data-meaning="yang lebih utama">الأَوْلَى</span> <span class="tooltip" data-meaning="meninggalkan">تركُ</span> <span class="tooltip" data-meaning="salam">السلامِ</span> <span class="tooltip" data-meaning="kepadanya">عليهِ</span>، <span class="tooltip" data-meaning="maka jika">فإنْ</span> <span class="tooltip" data-meaning="memberi salam">سلَّمَ</span> [<span class="tooltip" data-meaning="seseorang">عليه أحد</span>] <span class="tooltip" data-meaning="5">(٥)</span> <span class="tooltip" data-meaning="cukuplah">كفاهُ</span> <span class="tooltip" data-meaning="menjawab">الردُّ</span> <span class="tooltip" data-meaning="dengan isyarat">بالإشارةِ</span> <span class="tooltip" data-meaning="dan jika">وإنْ</span> <span class="tooltip" data-meaning="menjawab">ردَّ</span> <span class="tooltip" data-meaning="dengan lafazh">لفظًا</span> <span class="tooltip" data-meaning="ia mengulang">استأنفَ</span> <span class="tooltip" data-meaning="memohon perlindungan">الاستعاذةَ</span> <span class="tooltip" data-meaning="dan">و</span> <span class="tooltip" data-meaning="membaca">قرأَ</span>. <span class="tooltip" data-meaning="berkata">قالَ</span> <span class="tooltip" data-meaning="An-Nawawi">النوويُّ</span> <span class="tooltip" data-meaning="6">(٦)</span>: <span class="tooltip" data-meaning="di dalamnya">فيهِ</span> <span class="tooltip" data-meaning="pertimbangan">نظرٌ</span>، <span class="tooltip" data-meaning="dan yang zhahir">والظاهرُ</span> <span class="tooltip" data-meaning="bahwa disyariatkan">أنهُ يُشْرَعُ</span> <span class="tooltip" data-meaning="salam">السلامُ</span> <span class="tooltip" data-meaning="kepadanya">عليهِ</span> <span class="tooltip" data-meaning="dan wajib">ويجبُ</span> <span class="tooltip" data-meaning="atasnya">عليهِ</span> <span class="tooltip" data-meaning="menjawab">الردُّ</span>.
+                </p>
+                
+                <p>
+                    <span class="tooltip" data-meaning="dan disunnahkan">ويندبُ</span> <span class="tooltip" data-meaning="7">(٧)</span> <span class="tooltip" data-meaning="salam">السلامُ</span> <span class="tooltip" data-meaning="kepada">على</span> <span class="tooltip" data-meaning="orang yang masuk">مَنْ دخلَ</span> <span class="tooltip" data-meaning="rumah">بيتًا</span> [<span class="tooltip" data-meaning="meskipun">وإن لم يكن</span>] <span class="tooltip" data-meaning="8">(٨)</span> <span class="tooltip" data-meaning="di dalamnya">فيهِ</span> <span class="tooltip" data-meaning="seseorang">أحدٌ</span> <span class="tooltip" data-meaning="karena firman-Nya">لقوِله تعالَى</span>: {<span class="tooltip" data-meaning="Maka ketika kalian masuk">فَإِذَا دَخَلْتُمْ</span> <span class="tooltip" data-meaning="rumah-rumah">بُيُوتًا</span> <span class="tooltip" data-meaning="maka ucapkanlah salam">فَسَلِّمُوا</span> <span class="tooltip" data-meaning="atas diri kalian">عَلَى أَنْفُسِكُمْ</span>} <span class="tooltip" data-meaning="9">(٩)</span> <span class="tooltip" data-meaning="ayat">الآيةَ</span>. <span class="tooltip" data-meaning="dan telah dikeluarkan">وأخرجَ</span> <span class="tooltip" data-meaning="Al-Bukhari">البخاريُّ</span> <span class="tooltip" data-meaning="10">(١٠)</span> <span class="tooltip" data-meaning="di dalam">في</span> <span class="tooltip" data-meaning="Al-Adab Al-Mufrad">الأدبِ المفردِ</span>، <span class="tooltip" data-meaning="dan">و</span> <span class="tooltip" data-meaning="Ibnu Abu Syaibah">ابنُ أبي شيبةَ</span> <span class="tooltip" data-meaning="11">(١١)</span> <span class="tooltip" data-meaning="dengan sanad">بإسنادٍ</span> <span class="tooltip" data-meaning="hasan">حسنِ</span> <span class="tooltip" data-meaning="dari">عنْ</span> <span class="tooltip" data-meaning="Ibnu Umar">ابن عمرَ</span> - <span class="tooltip" data-meaning="semoga Allah meridhai keduanya">رضي الله عنه</span> -: "<span class="tooltip" data-meaning="disunnahkan">يستحبُّ</span> <span class="tooltip" data-meaning="jika">إذا</span> <span class="tooltip" data-meaning="tidak ada">لم يكنْ</span> <span class="tooltip" data-meaning="di dalam">في</span> <span class="tooltip" data-meaning="rumah">البيتِ</span> <span class="tooltip" data-meaning="seseorang">أحدٌ</span> <span class="tooltip" data-meaning="bahwa mengatakan">أنْ يقولَ</span> <span class="tooltip" data-meaning="salam">السلامُ</span> <span class="tooltip" data-meaning="atas kami">علينا</span> <span class="tooltip" data-meaning="dan">و</span> <span class="tooltip" data-meaning="atas">على</span> <span class="tooltip" data-meaning="hamba-hamba">عبادِ</span> <span class="tooltip" data-meaning="Allah">اللَّهِ</span> <span class="tooltip" data-meaning="yang shalih">الصالحين</span>". <span class="tooltip" data-meaning="dan telah dikeluarkan">وأخرجَ</span> <span class="tooltip" data-meaning="Ath-Thabrani">الطبرانيُّ</span> <span class="tooltip" data-meaning="12">(١٢)</span> <span class="tooltip" data-meaning="dari">عنْ</span> <span class="tooltip" data-meaning="Ibnu Abbas">ابن عباسٍ</span> <span class="tooltip" data-meaning="semisalnya">نحوَه</span>.
+                </p>
+                
+                <p>
+                    <span class="tooltip" data-meaning="Maka jika">فإنْ</span> <span class="tooltip" data-meaning="menduga">ظنَّ</span> <span class="tooltip" data-meaning="yang melewati">المارُّ</span> <span class="tooltip" data-meaning="bahwa">أنهُ</span> <span class="tooltip" data-meaning="jika">إذا</span> <span class="tooltip" data-meaning="memberi salam">سلَّمَ</span> <span class="tooltip" data-meaning="kepada">على</span> <span class="tooltip" data-meaning="yang duduk">القاعدِ</span> <span class="tooltip" data-meaning="tidak">لا</span> <span class="tooltip" data-meaning="menjawab">يردُّ</span> <span class="tooltip" data-meaning="atasnya">عليهِ</span> <span class="tooltip" data-meaning="maka ia meninggalkan">فإنهُ يتركُ</span> <span class="tooltip" data-meaning="dugaannya">ظنَّه</span> <span class="tooltip" data-meaning="dan memberi salam">ويسلِّمُ</span>، <span class="tooltip" data-meaning="mungkin">فلعلَّ</span> <span class="tooltip" data-meaning="dugaannya">ظنَّه</span> <span class="tooltip" data-meaning="salah">يخطئُ</span> <span class="tooltip" data-meaning="dan jika">وإنْ</span> <span class="tooltip" data-meaning="tidak menjawab">لم يردَ</span> <span class="tooltip" data-meaning="atasnya">عليهِ</span> <span class="tooltip" data-meaning="salamnya">سلامَه</span> <span class="tooltip" data-meaning="menjawabnya">ردَّتْ</span> <span class="tooltip" data-meaning="atasnya">عليهِ</span> <span class="tooltip" data-meaning="para malaikat">الملائكةُ</span> <span class="tooltip" data-meaning="sebagaimana">كما</span> <span class="tooltip" data-meaning="telah datang">وردَ</span> <span class="tooltip" data-meaning="itu">ذلكَ</span>، <span class="tooltip" data-meaning="adapun">وأما</span> <span class="tooltip" data-meaning="orang yang">مَنْ</span> <span class="tooltip" data-meaning="berkata">قالَ</span> <span class="tooltip" data-meaning="tidak memberi salam">لا يسلِّمُ</span> <span class="tooltip" data-meaning="kepada">على</span> <span class="tooltip" data-meaning="orang yang">مَنْ</span> <span class="tooltip" data-meaning="diduga">ظنَّ</span> <span class="tooltip" data-meaning="bahwa">أنهُ</span> <span class="tooltip" data-meaning="tidak menjawab">لا يردُّ</span> <span class="tooltip" data-meaning="atasnya">عليهِ</span> <span class="tooltip" data-meaning="karena">لأنهُ</span> <span class="tooltip" data-meaning="menjadi sebab">يكونُ</span> <span class="tooltip" data-meaning="untuk mendosakan">لسببٍ لتأثيمِ</span> <span class="tooltip" data-meaning="yang lain">الآخرِ</span> <span class="tooltip" data-meaning="maka">فهوَ</span> <span class="tooltip" data-meaning="perkataan">كلامٌ</span> <span class="tooltip" data-meaning="tidak">غيرُ</span> <span class="tooltip" data-meaning="benar">صحيحٍ</span>، <span class="tooltip" data-meaning="karena">لأنَّ</span> <span class="tooltip" data-meaning="perintah">المأموراتِ</span> <span class="tooltip" data-meaning="syar'i">الشرعيةَ</span> <span class="tooltip" data-meaning="tidak ditinggalkan">لا تُتْرَكُ</span> <span class="tooltip" data-meaning="seperti">لمثلِ</span> <span class="tooltip" data-meaning="ini">هذَا</span>، <span class="tooltip" data-meaning="telah menyebutkan">ذكرَ</span> [<span class="tooltip" data-meaning="maknanya">معناهُ</span>] <span class="tooltip" data-meaning="13">(١٣)</span> <span class="tooltip" data-meaning="An-Nawawi">النوويُّ</span> <span class="tooltip" data-meaning="14">(١٤)</span>.
+                </p>
+                
+                <p>
+                    <span class="tooltip" data-meaning="dan berkata">وقالَ</span> <span class="tooltip" data-meaning="Ibnu Daqiq Al-'Ied">ابنُ دقيقِ العيدِ</span> <span class="tooltip" data-meaning="15">(١٥)</span>: <span class="tooltip" data-meaning="tidak sepatutnya">لا ينبغي</span> <span class="tooltip" data-meaning="bahwa memberi salam">أنْ يسلِّمَ</span> <span class="tooltip" data-meaning="kepadanya">عليهِ</span> <span class="tooltip" data-meaning="karena">الأنَّ</span> <span class="tooltip" data-meaning="menjerumuskan">توريطَ</span> <span class="tooltip" data-meaning="muslim">المسلمِ</span> <span class="tooltip" data-meaning="dalam dosa">في المعصيةِ</span> <span class="tooltip" data-meaning="lebih berat">أشدُّ</span> <span class="tooltip" data-meaning="dari">منْ</span> <span class="tooltip" data-meaning="maslahat">مصلحةِ</span> <span class="tooltip" data-meaning="salam">السلامِ</span> <span class="tooltip" data-meaning="kepadanya">عليهِ</span>، <span class="tooltip" data-meaning="dan menjalankan">وامتثالُ</span> <span class="tooltip" data-meaning="hadis">حديثٍ</span> <span class="tooltip" data-meaning="perintah">الأمرِ</span> <span class="tooltip" data-meaning="menyebarkan">بالإفشاءِ</span> <span class="tooltip" data-meaning="terpenuhi">يحصلُ</span> <span class="tooltip" data-meaning="dengan">معَ</span> <span class="tooltip" data-meaning="selain">غيرِ</span> <span class="tooltip" data-meaning="ini">هذَا</span> <span class="tooltip" data-meaning="1">(١)</span>. <span class="tooltip" data-meaning="Jika dikatakan">فإنْ قيلَ</span>: <span class="tooltip" data-meaning="apakah">هلْ</span> <span class="tooltip" data-meaning="baik">يحسنُ</span> <span class="tooltip" data-meaning="bahwa mengatakan">أنْ يقولَ</span>: "<span class="tooltip" data-meaning="menjawablah">ردُّ</span> <span class="tooltip" data-meaning="salam">السلامِ</span> <span class="tooltip" data-meaning="karena">فإنهُ</span> <span class="tooltip" data-meaning="wajib">واجبٌ</span>"، <span class="tooltip" data-meaning="dikatakan">قيلَ</span>: <span class="tooltip" data-meaning="ya">نعمْ</span> <span class="tooltip" data-meaning="karena">فإنهُ</span> <span class="tooltip" data-meaning="dari">منَ</span> <span class="tooltip" data-meaning="amar makruf">الأمرِ بالمعروفِ</span> <span class="tooltip" data-meaning="dan">و</span> <span class="tooltip" data-meaning="nahi mungkar">النَّهْي عن المنكرِ</span> <span class="tooltip" data-meaning="maka wajib">فيجبُ</span>، <span class="tooltip" data-meaning="maka jika">فإنْ</span> <span class="tooltip" data-meaning="tidak wajib">لم يجبْ</span> <span class="tooltip" data-meaning="baik">حَسُنَ</span> <span class="tooltip" data-meaning="bahwa membebaskannya">أن يحلِّلَه</span> <span class="tooltip" data-meaning="dari">منْ</span> <span class="tooltip" data-meaning="hak">حقِّ</span> <span class="tooltip" data-meaning="menjawab">الردِّ</span>.
+                </p>
+            </div>
+        </section>
+
+        <section id="fawaid">
+            <h3>فوائد الحديث (Pelajaran Penting)</h3>
+            
+            <div class="faedah-item">
+                <div class="faedah-number">١</div>
+                <div class="faedah-text">
+                    <p class="arabic">فِيهِ أَنَّ تَسْلِيمَ الْوَاحِدِ يُجْزِئُ عَنِ الْجَمَاعَةِ ابْتِدَاءً وَرَدًّا.</p>
+                    <p class="translation">Berisi ketentuan bahwa salam satu orang sudah mencukupi bagi seluruh kelompok, baik saat memulai maupun menjawab salam (hukumnya kifayah).</p>
+                </div>
+            </div>
+
+            <div class="faedah-item">
+                <div class="faedah-number">٢</div>
+                <div class="faedah-text">
+                    <p class="arabic">فِيهِ اسْتِثْنَاءُ حَالَاتٍ لَا يُسْتَحَبُّ فِيهَا ابْتِدَاءُ السَّلَامِ كَالْأَكْلِ وَالْخَلَاءِ وَالصَّلَاةِ.</p>
+                    <p class="translation">Menjelaskan pengecualian kondisi yang tidak dianjurkan memulai salam, seperti saat makan, di tempat buang air, shalat, dan mengumandangkan azan.</p>
+                </div>
+            </div>
+
+            <div class="faedah-item">
+                <div class="faedah-number">٣</div>
+                <div class="faedah-text">
+                    <p class="arabic">فِيهِ كَرَاهَةُ السَّلَامِ حَالَ الْخُطْبَةِ يَوْمَ الْجُمُعَةِ لِلْأَمْرِ بِالْإِنْصَاتِ.</p>
+                    <p class="translation">Berisi hukum makruh memberi salam saat khutbah Jumat karena adanya perintah untuk diam mendengarkan khutbah.</p>
+                </div>
+            </div>
+
+            <div class="faedah-item">
+                <div class="faedah-number">٤</div>
+                <div class="faedah-text">
+                    <p class="arabic">فِيهِ اسْتِحْبَابُ السَّلَامِ عِنْدَ دُخُولِ الْبَيْتِ وَإِنْ لَمْ يَكُنْ فِيهِ أَحَدٌ.</p>
+                    <p class="translation">Berisi anjuran memberi salam saat masuk rumah meskipun kosong, dengan mengucapkan "السَّلامُ عَلَيْنا وَعَلى عِبادِ اللَّهِ الصَّالِحِينَ".</p>
+                </div>
+            </div>
+
+            <div class="faedah-item">
+                <div class="faedah-number">٥</div>
+                <div class="faedah-text">
+                    <p class="arabic">فِيهِ أَنَّ مَنْ ظَنَّ أَنَّ مَنْ عِنْدَهُ لَا يَرُدُّ يَتْرُكُ ظَنَّهُ وَيُسَلِّمُ.</p>
+                    <p class="translation">Menunjukkan bahwa jika seseorang menduga orang lain tidak akan menjawab salam, ia tetap harus memberi salam, karena malaikat yang akan menjawabnya jika orang tersebut diam.</p>
+                </div>
+            </div>
+
+            <div class="faedah-item">
+                <div class="faedah-number">٦</div>
+                <div class="faedah-text">
+                    <p class="arabic">فِيهِ أَنَّ أَمْرَ الْمَعْرُوفِ وَنَهْيَ الْمُنْكَرِ وَاجِبٌ فِي حَقِّ مَنْ تَرَكَ رَدَّ السَّلَامِ.</p>
+                    <p class="translation">Berisi kebolehan menegur orang yang tidak menjawab salam karena menjawab salam itu wajib, termasuk dalam kategori amar makruf nahi mungkar.</p>
+                </div>
+            </div>
+        </section>
+
+        <section id="uji-pemahaman" style="text-align: center;">
+            <h3>Uji Pemahaman Anda</h3>
+            <p>Setelah mempelajari matan, terjemahan, syarah, dan faedah hadis Bab 8, saatnya menguji pemahaman Anda melalui Uji Formatif yang telah disediakan.</p>
+            <a href="uji-formatif-8.html" class="btn">Mulai Uji Formatif Bab 8</a>
+        </section>
+    </main>
+
+    <footer>
+        <p style="font-size: 1.2em; color: var(--kuning); margin-bottom: 0.5rem;">الحديث للفصل الرابع أ</p>
+        <p>© 2026 MAS Diniyah Limo Jurai. Hak Cipta Dilindungi.</p>
+        <p>Penulis: In'amul Hasan, S.Ag., M.Si. | Kontak: <a href="mailto:inamul.hasan@ui.ac.id">inamul.hasan@ui.ac.id</a></p>
+    </footer>
+
+    <script>
+        document.querySelectorAll('.tooltip').forEach(item => {
+            item.addEventListener('click', function(e) {
+                document.querySelectorAll('.tooltip.active').forEach(el => {
+                    if(el !== item) el.classList.remove('active');
+                });
+                this.classList.toggle('active');
+                e.stopPropagation();
+            });
+        });
+        document.addEventListener('click', () => {
+            document.querySelectorAll('.tooltip.active').forEach(el => el.classList.remove('active'));
+        });
+    </script>
+</body>
+</html>

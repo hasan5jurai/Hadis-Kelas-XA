@@ -1,0 +1,342 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Uji Formatif Bab 6 | الحديث للفصل الرابع أ</title>
+    <style>
+        :root {
+            --hitam: #000000;
+            --kuning: #FFD700;
+            --emas: #D4AF37;
+            --putih: #FFFFFF;
+        }
+        body {
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+            background-color: var(--putih);
+            color: var(--hitam);
+            line-height: 1.6;
+            margin: 0;
+            padding: 0;
+        }
+        header, footer {
+            background-color: var(--hitam);
+            color: var(--kuning);
+            padding: 1.5rem 1rem;
+            text-align: center;
+            border-bottom: 3px solid var(--emas);
+        }
+        footer {
+            border-bottom: none;
+            border-top: 3px solid var(--emas);
+            margin-top: 3rem;
+        }
+        header nav { margin-bottom: 1rem; }
+        header nav a {
+            color: var(--emas);
+            text-decoration: none;
+            font-weight: bold;
+            margin: 0 10px;
+            border: 1px solid var(--emas);
+            padding: 6px 12px;
+            border-radius: 4px;
+            transition: all 0.3s;
+        }
+        header nav a:hover { 
+            background-color: var(--kuning); 
+            color: var(--hitam); 
+        }
+        header h1 { font-size: 1.6em; margin: 0.5rem 0; color: var(--kuning); }
+        header h2, header h3 { font-weight: 400; margin: 0.3rem 0; color: var(--putih); }
+        
+        main {
+            max-width: 800px;
+            margin: 2rem auto;
+            padding: 0 1.5rem;
+        }
+        section {
+            background: var(--putih);
+            border: 1px solid var(--emas);
+            border-radius: 8px;
+            padding: 2rem;
+            margin-bottom: 2rem;
+            box-shadow: 0 4px 8px rgba(0, 0, 0, 0.05);
+        }
+        h3 {
+            color: var(--hitam);
+            border-bottom: 2px solid var(--emas);
+            padding-bottom: 0.5rem;
+            margin-top: 0;
+        }
+        .score-display {
+            font-size: 2.5em;
+            font-weight: bold;
+            color: var(--kuning);
+            text-align: center;
+            margin: 1rem 0;
+            background-color: var(--hitam);
+            padding: 1rem;
+            border-radius: 8px;
+            border: 2px solid var(--emas);
+        }
+        .quiz-question {
+            margin-bottom: 1.5rem;
+            padding-bottom: 1.5rem;
+            border-bottom: 1px solid var(--emas);
+        }
+        .quiz-question:last-child { border-bottom: none; }
+        .question-text {
+            font-weight: bold;
+            margin-bottom: 0.8rem;
+            color: var(--hitam);
+        }
+        .options label {
+            display: block;
+            padding: 0.8rem;
+            margin-bottom: 0.5rem;
+            background-color: var(--putih);
+            border: 1px solid var(--emas);
+            border-radius: 6px;
+            cursor: pointer;
+            transition: all 0.2s;
+        }
+        .options label:hover { 
+            background-color: var(--kuning); 
+            color: var(--hitam);
+            border-color: var(--hitam);
+        }
+        .options input[type="radio"] { margin-right: 10px; accent-color: var(--hitam); }
+        
+        .btn {
+            display: inline-block;
+            padding: 12px 24px;
+            background-color: var(--hitam);
+            color: var(--kuning);
+            text-decoration: none;
+            border-radius: 6px;
+            font-weight: bold;
+            border: 2px solid var(--emas);
+            cursor: pointer;
+            font-size: 1em;
+            transition: all 0.3s;
+        }
+        .btn:hover { 
+            background-color: var(--kuning); 
+            color: var(--hitam);
+        }
+        .btn-secondary {
+            background-color: var(--putih);
+            color: var(--hitam);
+            margin-right: 10px;
+        }
+        .btn-secondary:hover { 
+            background-color: var(--hitam); 
+            color: var(--kuning); 
+        }
+        
+        .instruction {
+            color: var(--hitam);
+            font-weight: bold;
+            text-align: center;
+            margin-top: 1.5rem;
+            padding: 1rem;
+            background-color: var(--kuning);
+            border-radius: 8px;
+            border: 2px solid var(--emas);
+        }
+
+        footer a { color: var(--emas); text-decoration: none; }
+        footer a:hover { color: var(--kuning); }
+    </style>
+</head>
+<body>
+    <header>
+        <nav>
+            <a href="index.html">Beranda</a>
+            <a href="6.html">Materi Bab 6</a>
+        </nav>
+        <h1>Uji Formatif</h1>
+        <h2>MAS Diniyah Limo Jurai</h2>
+        <h3>Evaluasi Pembelajaran</h3>
+        <h2 style="color: var(--kuning); font-weight: bold;">Uji Formatif Bab 6</h2>
+        <p>Adab Makan (Menjaga Keberkahan Makanan): Matan, Terjemahan, dan Syarah Subulus Salam</p>
+    </header>
+
+    <main>
+        <form id="quizForm">
+            <section id="questions">
+                <h3>Soal Evaluasi</h3>
+                
+                <div class="quiz-question">
+                    <p class="question-text">1. Siapakah perawi hadis tentang adab makan dan larangan mengusap tangan sebelum menjilat?</p>
+                    <div class="options">
+                        <label><input type="radio" name="q1" value="a"> A. Abu Hurairah ra.</label>
+                        <label><input type="radio" name="q1" value="b"> B. Anas bin Malik ra.</label>
+                        <label><input type="radio" name="q1" value="c"> C. Abdullah bin Abbas ra.</label>
+                        <label><input type="radio" name="q1" value="d"> D. Abdullah bin Umar ra.</label>
+                    </div>
+                </div>
+
+                <div class="quiz-question">
+                    <p class="question-text">2. Apa larangan utama dalam hadis "فلا يمسح يدَه حتَّى يلْعقَها"?</p>
+                    <div class="options">
+                        <label><input type="radio" name="q2" value="a"> A. Mencuci tangan sebelum makan</label>
+                        <label><input type="radio" name="q2" value="b"> B. Mengusap tangan sebelum menjilatnya atau menjilatkannya ke orang lain</label>
+                        <label><input type="radio" name="q2" value="c"> C. Makan dengan tangan kiri</label>
+                        <label><input type="radio" name="q2" value="d"> D. Berbicara saat makan</label>
+                    </div>
+                </div>
+
+                <div class="quiz-question">
+                    <p class="question-text">3. Apa alasan Rasulullah saw. melarang mengusap tangan sebelum menjilat?</p>
+                    <div class="options">
+                        <label><input type="radio" name="q3" value="a"> A. Karena tidak tahu di mana keberkahan makanan berada</label>
+                        <label><input type="radio" name="q3" value="b"> B. Karena tangan menjadi kotor</label>
+                        <label><input type="radio" name="q3" value="c"> C. Karena dilarang oleh adat kebiasaan</label>
+                        <label><input type="radio" name="q3" value="d"> D. Karena membuat tangan bau</label>
+                    </div>
+                </div>
+
+                <div class="quiz-question">
+                    <p class="question-text">4. Menurut zhahir perintah dalam hadis, hukum menjilat jari, piring, dan memungut makanan yang jatuh adalah...</p>
+                    <div class="options">
+                        <label><input type="radio" name="q4" value="a"> A. Sunnah</label>
+                        <label><input type="radio" name="q4" value="b"> B. Mubah (boleh)</label>
+                        <label><input type="radio" name="q4" value="c"> C. Wajib (menurut Ibnu Hazm)</label>
+                        <label><input type="radio" name="q4" value="d"> D. Makruh</label>
+                    </div>
+                </div>
+
+                <div class="quiz-question">
+                    <p class="question-text">5. Apa makna "البركة" (keberkahan) menurut syarah?</p>
+                    <div class="options">
+                        <label><input type="radio" name="q5" value="a"> A. Hanya pertambahan harta</label>
+                        <label><input type="radio" name="q5" value="b"> B. Pertambahan, kebaikan, nutrisi, dan kekuatan untuk ketaatan</label>
+                        <label><input type="radio" name="q5" value="c"> C. Hanya rasa enak makanan</label>
+                        <label><input type="radio" name="q5" value="d"> D. Hanya keberkahan di akhirat</label>
+                    </div>
+                </div>
+
+                <div class="quiz-question">
+                    <p class="question-text">6. Menurut hadis, berapa jari yang digunakan Rasulullah saw. untuk makan?</p>
+                    <div class="options">
+                        <label><input type="radio" name="q6" value="a"> A. Satu jari</label>
+                        <label><input type="radio" name="q6" value="b"> B. Dua jari</label>
+                        <label><input type="radio" name="q6" value="c"> C. Tiga jari, dan kadang lima jika diperlukan</label>
+                        <label><input type="radio" name="q6" value="d"> D. Lima jari selalu</label>
+                    </div>
+                </div>
+
+                <div class="quiz-question">
+                    <p class="question-text">7. Apa yang harus dilakukan jika makanan jatuh dan menjadi najis?</p>
+                    <div class="options">
+                        <label><input type="radio" name="q7" value="a"> A. Langsung dibuang</label>
+                        <label><input type="radio" name="q7" value="b"> B. Hilangkan najis jika mungkin, jika tidak maka berikan kepada hewan</label>
+                        <label><input type="radio" name="q7" value="c"> C. Dimakan begitu saja</label>
+                        <label><input type="radio" name="q7" value="d"> D. Diberikan kepada orang lain</label>
+                    </div>
+                </div>
+
+                <div class="quiz-question">
+                    <p class="question-text">8. Menurut An-Nawawi, apakah boleh memberi makanan yang najis kepada hewan?</p>
+                    <div class="options">
+                        <label><input type="radio" name="q8" value="a"> A. Tidak boleh sama sekali</label>
+                        <label><input type="radio" name="q8" value="b"> B. Boleh, dan itu adalah ijma' umat Islam</label>
+                        <label><input type="radio" name="q8" value="c"> C. Hanya boleh di darurat</label>
+                        <label><input type="radio" name="q8" value="d"> D. Hanya boleh untuk hewan peliharaan</label>
+                    </div>
+                </div>
+
+                <div class="quiz-question">
+                    <p class="question-text">9. Apa yang dimaksud dengan "لا يدعها للشيطان" (jangan meninggalkannya untuk setan)?</p>
+                    <div class="options">
+                        <label><input type="radio" name="q9" value="a"> A. Membuang makanan sembarangan</label>
+                        <label><input type="radio" name="q9" value="b"> B. Meninggalkan makanan yang jatuh tanpa dimakan atau diberikan kepada hewan</label>
+                        <label><input type="radio" name="q9" value="c"> C. Memakan makanan yang najis</label>
+                        <label><input type="radio" name="q9" value="d"> D. Memberikan makanan kepada orang miskin</label>
+                    </div>
+                </div>
+
+                <div class="quiz-question">
+                    <p class="question-text">10. Implementasi modern dari adab makan dalam hadis ini di lingkungan madrasah adalah...</p>
+                    <div class="options">
+                        <label><input type="radio" name="q10" value="a"> A. Membuang sisa makanan di kantin tanpa peduli</label>
+                        <label><input type="radio" name="q10" value="b"> B. Menghabiskan makanan, tidak menyisakan, dan memungut makanan yang jatuh (jika masih bersih)</label>
+                        <label><input type="radio" name="q10" value="c"> C. Makan dengan cepat tanpa memperhatikan adab</label>
+                        <label><input type="radio" name="q10" value="d"> D. Berbicara keras saat makan di kantin</label>
+                    </div>
+                </div>
+            </section>
+
+            <section id="hasil-evaluasi" style="text-align: center; display: none;">
+                <h3>Hasil Evaluasi Anda</h3>
+                <p class="score-display" id="scoreValue">0/10</p>
+                <p id="scoreMessage" style="font-weight: bold; color: var(--hitam);">Teruslah belajar untuk meningkatkan pemahaman Anda.</p>
+            </section>
+
+            <section id="actions" style="text-align: center;">
+                <button type="button" class="btn btn-secondary" onclick="resetQuiz()">Ulangi Uji Formatif</button>
+                <button type="button" class="btn" onclick="submitQuiz()">Kirim Jawaban & Lihat Hasil</button>
+            </section>
+        </form>
+
+        <p class="instruction">Pastikan Anda telah menjawab semua 10 soal sebelum mengirim.</p>
+    </main>
+
+    <footer>
+        <p style="font-size: 1.2em; color: var(--kuning); margin-bottom: 0.5rem;">الحديث للفصل الرابع أ</p>
+        <p>© 2026 MAS Diniyah Limo Jurai. Hak Cipta Dilindungi.</p>
+        <p>Penulis: In'amul Hasan, S.Ag., M.Si. | Kontak: <a href="mailto:inamul.hasan@ui.ac.id">inamul.hasan@ui.ac.id</a></p>
+    </footer>
+
+    <script>
+        const correctAnswers = {
+            q1: 'c', q2: 'b', q3: 'a', q4: 'c', q5: 'b',
+            q6: 'c', q7: 'b', q8: 'b', q9: 'b', q10: 'b'
+        };
+
+        function submitQuiz() {
+            let score = 0;
+            let answered = 0;
+            const form = document.getElementById('quizForm');
+            const formData = new FormData(form);
+            
+            for (let [key, value] of formData.entries()) {
+                answered++;
+                if (correctAnswers[key] === value) {
+                    score++;
+                }
+            }
+
+            if (answered < 10) {
+                alert('Anda belum menjawab semua soal. Silakan lengkapi terlebih dahulu.');
+                return;
+            }
+
+            document.getElementById('scoreValue').textContent = score + '/10';
+            const msgElement = document.getElementById('scoreMessage');
+            const scoreDisplay = document.getElementById('scoreValue');
+            
+            if (score >= 8) {
+                msgElement.textContent = 'Mumtaz! Pemahaman Anda sangat baik.';
+                scoreDisplay.style.color = 'var(--kuning)';
+            } else if (score >= 6) {
+                msgElement.textContent = 'Jayyid. Tingkatkan lagi pemahaman Anda pada bagian syarah.';
+                scoreDisplay.style.color = 'var(--emas)';
+            } else {
+                msgElement.textContent = 'Teruslah belajar untuk meningkatkan pemahaman Anda.';
+                scoreDisplay.style.color = 'var(--kuning)';
+            }
+            
+            document.getElementById('hasil-evaluasi').style.display = 'block';
+            document.getElementById('hasil-evaluasi').scrollIntoView({ behavior: 'smooth' });
+        }
+
+        function resetQuiz() {
+            document.getElementById('quizForm').reset();
+            document.getElementById('hasil-evaluasi').style.display = 'none';
+            window.scrollTo({ top: 0, behavior: 'smooth' });
+        }
+    </script>
+</body>
+</html>
